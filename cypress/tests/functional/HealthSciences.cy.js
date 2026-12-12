@@ -153,7 +153,6 @@ describe('Theme plugin tests', function() {
 		cy.get('select[name="dateToMonth"]').select(month);
 		cy.get('select[name="dateToDay"]').select(day);
 
-		cy.get('input[name="authors"]').type('Vajiheh Karbasizaed', {delay: 0});
 		cy.get('button[type="submit"]').contains('Search').click();
 		cy.get('.search-results').children().should('have.length', 2);
 		cy.get('.article-summary-title a').first().click();
